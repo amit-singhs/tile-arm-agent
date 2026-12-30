@@ -1,0 +1,4 @@
+package:
+  imageName: arm-agent
+  imageIndexFilePath: ./build/index.js
+  outputFolder: ./deploy
